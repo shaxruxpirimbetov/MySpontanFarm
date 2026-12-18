@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "MySpontanFarm",
+    "slug": "my-spontan-farm",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-full.png",
+          "imageWidth": 260,
+          "resizeMode": "contain",
+          "backgroundColor": "#4fb0d9"
+        }
+      ],
+      "expo-screen-orientation",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": false,
+            "enableShrinkResourcesInReleaseBuilds": false,
+            "extraProguardRules": "-keep class expo.modules.** { *; }\n-keep class com.horcrux.svg.** { *; }\n-keep class com.reactnativecommunity.slider.** { *; }\n-keep class com.th3rdwave.safeareacontext.** { *; }\n-keep class com.reactnativecommunity.asyncstorage.** { *; }"
+          }
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.myspontan.farm"
+    },
+    "android": {
+      "package": "com.myspontan.farm",
+      "adaptiveIcon": {
+        "backgroundColor": "#7fd0ff",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "20463013-2f9b-4346-91e6-4ac30b0bd5e8"
+      }
+    },
+    "owner": "shaxrux13"
+  }
+}
